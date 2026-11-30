@@ -41,6 +41,7 @@
         <img src="https://img.shields.io/badge/Pandas-2563EB?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
         <img src="https://img.shields.io/badge/NumPy-4F46E5?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
         <img src="https://img.shields.io/badge/Scikit--learn-1E40AF?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/SciPy-2563EB?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
       </p>
       <p><b>Data engineering</b><br />
         <img src="https://img.shields.io/badge/Apache_Spark-2563EB?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
@@ -52,12 +53,15 @@
         <img src="https://img.shields.io/badge/Git-1E40AF?style=flat-square&logo=git&logoColor=white" alt="Git" />
         <img src="https://img.shields.io/badge/Linux-2563EB?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
         <img src="https://img.shields.io/badge/Jupyter-4F46E5?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+        <img src="https://img.shields.io/badge/Streamlit-1E40AF?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2563EB?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
       </p>
       <p><b>Methods</b><br />
         <img src="https://img.shields.io/badge/Machine_Learning-1E293B?style=flat-square" alt="Machine Learning" />
         <img src="https://img.shields.io/badge/Statistical_Modelling-1E293B?style=flat-square" alt="Statistical Modelling" />
         <img src="https://img.shields.io/badge/Bayesian_Networks-1E293B?style=flat-square" alt="Bayesian Networks" />
         <img src="https://img.shields.io/badge/NLP_/_RAG-1E293B?style=flat-square" alt="NLP / RAG" />
+        <img src="https://img.shields.io/badge/Portfolio_Optimization-1E293B?style=flat-square" alt="Portfolio Optimization" />
       </p>
     </td>
   </tr>
@@ -181,6 +185,20 @@
 <table>
   <tr>
     <td width="100%" valign="top">
+      <h3>📈 ETF Portfolio Backtester</h3>
+      <p><i>Allocation strategies on UCITS ETFs with monthly rebalancing, transaction costs and no look-ahead bias</i></p>
+      <p>A modular Python backtester comparing <b>equal weight</b>, <b>minimum variance</b> and <b>risk parity</b> on six UCITS ETFs listed on Borsa Italiana (EUR), with a live Streamlit dashboard and Telegram alerts scheduled on GitHub Actions.</p>
+      <p><b>Technical details:</b> yfinance data cached in Parquet behind a swappable source interface; monthly signals executed at the next close, with weight drift and turnover-based costs; a "future-poisoning" test guarding against look-ahead bias; Ledoit-Wolf covariance, SLSQP minimum variance and risk parity via damped Newton (Spinu, 2013); CAGR, Sharpe, Sortino, drawdown, tracking error and beta vs a 60/40 benchmark; Telegram alerts on drift above 5 points and 6–12 month momentum. Type hints (mypy strict), 105 pytest tests, CI on Python 3.11 and 3.13.</p>
+      <p><b>Selected results (Jul 2015 – Nov 2026, 10 bps costs):</b> risk parity reached a Sharpe of 0.75 with a −14.9% max drawdown, vs −22.0% for the 60/40 benchmark; unconstrained minimum variance held about 90% in bonds and had the lowest Sharpe (0.35), hit by the 2022 bond sell-off.</p>
+      <p><sub>No taxes or fixed broker fees; Yahoo Finance prices; a single historical period. Educational project, not investment advice.</sub></p>
+      <p>
+        <a href="https://etf-backtester.streamlit.app/"><img src="https://img.shields.io/badge/Live_Dashboard-2563EB?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0B1220" alt="Open the live dashboard" /></a>
+        <a href="https://github.com/alextaf2017/etf-portfolio-backtester"><img src="https://img.shields.io/badge/View_Repository-4F46E5?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220" alt="View ETF backtester repository" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
       <h3>🔥 Copernicus Earth Observation Data for Wildfire Risk Assessment</h3>
       <p><i>Published research · Metodi e Analisi Statistiche (MAS) 2024</i></p>
       <p>Analysis of the spatial distribution and environmental impact of wildfires in Italy during the 2023 summer season, using Earth Observation data from the EU Copernicus Programme (CEMS, EFFIS and Climate Data Store). Co-authored with Crescenza Calculli and Alessio Pollice.</p>
@@ -216,7 +234,7 @@
       <table>
         <tr><td><b>Data Science</b></td><td>Exploratory analysis, predictive modelling</td></tr>
         <tr><td><b>Statistics</b></td><td>Inference, regression, SEM, Bayesian methods</td></tr>
-        <tr><td><b>Insurance &amp; Finance</b></td><td>Risk analytics, claims analysis</td></tr>
+        <tr><td><b>Insurance &amp; Finance</b></td><td>Risk analytics, claims analysis, portfolio backtesting</td></tr>
         <tr><td><b>Data Engineering</b></td><td>Lakehouse architecture, data quality</td></tr>
         <tr><td><b>Artificial Intelligence</b></td><td>RAG, LLMs, information retrieval</td></tr>
       </table>
